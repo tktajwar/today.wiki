@@ -2,10 +2,10 @@
 
 ## Sections
 
-* [Interface](<Interface.md>)
-	* [Why CLI](<Interface.md#Why-CLI>)
-	* [Positional Arguments](<Interface.md#Positional-Arguments>)
-	* [Flags](<Interface.md#Flags>)
+* [Interface](<Interface>)
+	* [Why CLI](<Interface#Why-CLI>)
+	* [Positional Arguments](<Interface#Positional-Arguments>)
+	* [Flags](<Interface#Flags>)
 * [Task and Data](<Task and Data.md>)
 	* [Basic Task and Data](<Task and Data.md#Basic-Task-and-Data>)
 	* [Advanced Data](<Task and Data.md#Advanced-Data>)
