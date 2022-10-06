@@ -17,3 +17,5 @@
 	* [Configure Settings](<Settings and Personalization#Configure-Settings>)
 	* [Change Theme](<Settings and Personalization#Change-Theme>)
 * [File Management](<File Management>)
+* [Install Today](<Install Today>)
+    * [Cloning From Git](<Install Today#Cloning-From-Git>)
