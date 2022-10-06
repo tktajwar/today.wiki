@@ -1,6 +1,4 @@
-# Install Today
-
-## Cloning From Git
+# Cloning From Git
 
 ```bash
 git clone https://github.com/TajwarHjkl/today
