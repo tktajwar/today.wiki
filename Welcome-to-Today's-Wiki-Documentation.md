@@ -1,6 +1,4 @@
-# Welcome to Today's Wiki Documentation
-
-## Sections
+# Sections
 
 * [Interface](<Interface>)
 	* [Why CLI](<Interface#Why-CLI>)
