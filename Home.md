@@ -1,6 +1,4 @@
-# Learn To Use Today
-
-## Sections
+# Today Documentation
 
 * [Interface](<Interface>)
 	* [Why CLI](<Interface#Why-CLI>)
