@@ -18,4 +18,5 @@
 	* [Change Theme](<Settings and Personalization#Change-Theme>)
 * [File Management](<File Management>)
 * [Install Today](<Install Today>)
-    * [Cloning From Git](<Install Today#Cloning-From-Git>)
+    * [Install With Pip](<Install Today#Install-With-Pip>)
+    * [Clone The Project](<Install Today#Clone-The-Project>)
