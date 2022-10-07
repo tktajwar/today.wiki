@@ -1,4 +1,6 @@
-# Sections
+# Learn To Use Today
+
+## Sections
 
 * [Interface](<Interface>)
 	* [Why CLI](<Interface#Why-CLI>)
@@ -17,6 +19,9 @@
 	* [Configure Settings](<Settings and Personalization#Configure-Settings>)
 	* [Change Theme](<Settings and Personalization#Change-Theme>)
 * [File Management](<File Management>)
+
+# Install Today
+
 * [Install Today](<Install Today>)
     * [Install With Pip](<Install Today#Install-With-Pip>)
     * [Clone The Project](<Install Today#Clone-The-Project>)
